@@ -54,3 +54,54 @@ Asynchronous component interaction experimentation & tests.
 <br> <b>Testing & Monitoring</b> </br>
 <br> <b>For week ending 20/10/2017</b> </br>
 </p>
+
+<b><br> 1. EFS MONITORING METRICS</br></b>
+
+<b>Before, During and After Testing</b>
+
+<br> (i) During the test, EFS TotalIOBytes stood at maximum of 3BilBytes, this is from 615MilByte before the test.</br>
+</>Throughput:
+3,000,000,000 MilBytes/ (5*60*1024*1024 Bytes) =9.5MiB/s
+File system size (in GB):
+Dividing the average throughput number (in KB/s) by the baseline throughput number (50 KB/s/GiB)
+Apprx. {(1,627KiB/s)/(50 KB/s/GiB)} = 195GiB</br>
+<br> (ii) The BurstCreditBalance does not change given the same period data upload it remain at  2.3 TB but dropped upto 2.2 TB immediatley after the test</br>
+<br> (iii) At this point the number of connections that were hitting the EFS increased from 1 to 3 with datawriteIO hitting a max of 2.258 Bil</br>
+
+
+![alt text](https://INSERT LINK")
+
+<b> 2. Postgres Metrics Before, During and After Testing </b>
+<br>Analysis</br>
+
+![alt text](https://INSERT LINK")
+
+<b>CPU UTILIZATION</b>
+<br>Before test (12:35- 12:41) = 3%</br>
+<br>During test (12:42-13:15 hrs) = 97.6%</br>
+<br>After test (13:16….. hrs) = went back to normal (3%).</br>
+<br>Memory Utilization (Total 5.6 GiB)</br>
+</br>Before test (12:35- 12:41) memory available was = 4.825 GiB </br>
+<br>During test (12:42-13:15 hrs) memory available was = 4.328 GiB</br>
+Used Memory was = 0.5 GiB
+
+<b>Throughput </b>
+<br>Write: </br>
+<br>Before test  = 138 kBps</br>
+<br>Read</br>
+<br>Before Test = 6 kBps</br>
+<br>During test (12:42-13:15 hrs) Average =8 kBps</br>
+
+<b> 3. CloudWatch Monitoring - Memory Utilization</b>
+<br>Analysis</br>
+<br>Before, During and After Testing</br>
+<br>Summary</br>
+<br>Initial memory utilization before test noted to be 65% for single (1 instance)</br>
+<br>During test memory increases between 70 to 75 %, one additional instance is registered.</br>
+<br>At 75% to 80% another instance was added. In total three (3) instances launched</br>
+<br>Scaled down to one(1) instance when memory <68% for a period of 5 minutes</br>
+
+![alt text](https://INSERT LINK")
+
+
+
