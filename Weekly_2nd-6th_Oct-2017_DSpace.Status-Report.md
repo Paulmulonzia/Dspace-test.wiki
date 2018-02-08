@@ -32,7 +32,6 @@ Decoupling Components & Layers with AWS capabilities.
  <br><b>N/B:</b></br>
  <br>Each of the DSpace(account) can be accessed via the 5 subdomains above using the following credentials:</br>
 <br>Email: dspace.project@digitaldividedata.com</br>
-                            <br>Password: 12#dsp@c3</br>
 <br><b>Each subdomain represents a different DSpace Instance.</b></br>
 <br><b>ELB</b>. We have an internet-facing ELB which routes traffic to our Tomcat EC2 servers.</br>
  <br><b>EC2 AMI</b>. We have Apache, Tomcat and DSpace setup and installed. </br>
