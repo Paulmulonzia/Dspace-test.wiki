@@ -38,10 +38,22 @@ Decoupling Components & Layers with AWS capabilities.
  <br><b>EC2 AMI</b>. We have Apache, Tomcat and DSpace setup and installed. </br>
 <br>DSpace installation directory mounted on EFS (/efs) a/efs/dspace, /efs/dspace1, /efs/dspace2, /efs/dspace3, /efs/dspace4)</br>
 <br><b>AutoScaling</b>. The architecture is now configured  to scale up or down according to two policies which check <b>MemoryUtilization</b> (a custom metric). These policies are:</br>
-<br><b>dspace_increase:</b> executed when the alarm Increase Group Size is breached (MemoryUtilization >= 90 for 300 seconds). When this happens, an instance is added to the Autoscaling Group and waits for 300 seconds before allowing another scaling activity.</br>
-<br>dspace_decrease: executed when the alarm Decrease Group Size is breached (MemoryUtilization <= 80 for 300 seconds). When this happens, an instance is removed from the Autoscaling Group using the <b>NewestInstance </b>termination policy and waits for 300 seconds before allowing another scaling activity. </br>
+<br><b> - dspace_increase:</b> executed when the alarm Increase Group Size is breached (MemoryUtilization >= 90 for 300 seconds). When this happens, an instance is added to the Autoscaling Group and waits for 300 seconds before allowing another scaling activity.</br>
+<br><b> - dspace_decrease:</b> executed when the alarm Decrease Group Size is breached (MemoryUtilization <= 80 for 300 seconds). When this happens, an instance is removed from the Autoscaling Group using the <b>NewestInstance </b>termination policy and waits for 300 seconds before allowing another scaling activity. </br>
 <br><b>RDS.</b> We are using RDS Postgres DB Instance for our databases <b>(dspacedb, dspacedb1, dspacedb2, dspacedb3 and dspacedb4).</b></br>
 <br><b>EFS.</b> We have successfully implemented and tested this, we have mounted the 3 dspace folders onto the EFS <b>(/dspace, /dspace1, /dspace2, /dspace3 and /dspace4).</b> This allows sharing of resources amongst EC2 Tomcat instances. </br>
 
+<br><b>Category 6's Summary</b></br>
+<br><b>Components & features isolation PoCs and Pilot testing.</b></br>
+<br><b>Tasks</b> </br>
+<br>Task 1: Testing using jmeter</br>
+<br>Task 2: CloudWatch Monitoring</br>
+<br>Task 3: Grafana (RDS and EFS)</br>
+
+<br><b>Accomplishment</b></br>
+Successfully tested & monitored based on the attached report
+
+<br><b>Plans for next week </b></br>
+Continue with Category 6 and start Category 7
 
 
