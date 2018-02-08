@@ -51,9 +51,9 @@ Decoupling Components & Layers with AWS capabilities.
 <br>Task 3: Grafana (RDS and EFS)</br>
 
 <br><b>Accomplishment</b></br>
-Successfully tested & monitored based on the attached report
+<br>Successfully tested & monitored based on the attached report</br>
 
 <br><b>Plans for next week </b></br>
-Continue with Category 6 and start Category 7
+<br>Continue with Category 6 and start Category 7</br>
 
 
